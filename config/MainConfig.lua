@@ -26,6 +26,7 @@ Config.dispatchScript = "none"
 -- piotreq_gpt
 -- rcore_dispatch
 -- kartik-mdt
+-- op-policejob
 
 Config.CurrencySettings = {
     -- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat
